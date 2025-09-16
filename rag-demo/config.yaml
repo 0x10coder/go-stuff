@@ -1,0 +1,8 @@
+log_file: "./rag-demo.log"
+log_level: "INFO"
+weaviate_host: "172.17.110.174:8080"
+weaviate_scheme: "http"
+ollama_addr: "http://172.17.110.174:11434"
+bind: ":9000"
+embedding_model: "nomic-embed-text"
+generation_model: "qwen3:0.6b"
